@@ -1,5 +1,7 @@
 # Data Structures — fast path, deep understanding
 
+> **Solution architect interview track:** Use the [practical interview guide](./solution-architect-interview-guide.md) for data-structure choices, short answers, and interviewer follow-ups.
+
 > Read in a dark-themed Markdown preview if you prefer; this guide uses text diagrams and contrast-independent labels rather than color. You do **not** have to memorize every implementation. Remember the invariant, operation cost, and trade-off.
 
 ## If time is short
